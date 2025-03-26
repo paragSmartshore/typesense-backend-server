@@ -1,5 +1,7 @@
 # typesense-instantsearch-demo
 
+## Note: This is only the backend server for the typesense search. The frontend is a seperate repository (typesense-with-nextjs)
+
 This is a demo that shows you a quick search interface that was built with [typesense-instantsearch-adapter](https://github.com/typesense/typesense-instantsearch-adapter).
 
 Read the accompanying walk-through here: [https://typesense.org/docs/latest/guide/search-ui-components.html](https://typesense.org/docs/latest/guide/search-ui-components.html).
